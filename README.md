@@ -28,16 +28,6 @@ streamlit run app.py
 
 Choose a model, adjust its flexibility, view the fitted curve, inspect GAM effects, and run the held-out comparison. The app uses the same functions as the command-line walkthrough.
 
-## Deploy your own copy
-
-The project already has a [live app](https://beyond-linearity-splines-and-gams-with-scikit-learn-w8eqe5c4zv.streamlit.app/). To deploy your own copy, use [Streamlit Community Cloud](https://share.streamlit.io/):
-
-1. Sign in with GitHub and connect the public repository.
-2. Create an app from `aditya00801/beyond-linearity-splines-and-gams-with-scikit-learn`, branch `main`, entrypoint `app.py`.
-3. Deploy it and share the URL Streamlit assigns.
-
-Streamlit Community Cloud needs permission to read the GitHub repository. Its deployment steps are described in the [official guide](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy).
-
 ## Run the tests
 
 ```bash
